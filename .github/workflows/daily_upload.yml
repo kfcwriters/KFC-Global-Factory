@@ -5,7 +5,7 @@ name: 🎵 Daily AI Music Upload
 # ──────────────────────────────────────────────────────────────────────────────
 on:
   schedule:
-    # Every day at 10:00 AM UTC  →  3:35 PM IST
+    # Every day at 10:00 AM UTC  →  3:30 PM IST
     - cron: "0 10 * * *"
 
   # Allow manual runs from the GitHub Actions tab
